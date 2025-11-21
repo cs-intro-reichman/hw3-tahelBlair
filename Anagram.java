@@ -72,6 +72,6 @@ public class Anagram {
 			ranAna = ranAna + str.charAt(ran);
 			str = str.substring(0,ran) + str.substring(ran+1);
 		}
-		return ranAna;
+		return ranAna; 
 	}
 }
